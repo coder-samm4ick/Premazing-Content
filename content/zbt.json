@@ -1,9 +1,10 @@
-﻿{
-  "enabled": false,
-  "name": "Premazing Online — ЗБТ",
+{
+  "name": "Premazing Online \u2014 \u0417\u0411\u0422",
   "description": "",
   "startAt": "",
   "endAt": "",
-  "maxParticipants": 100,
-  "whitelistRequired": true
+  "maxParticipants": 1,
+  "enabled": true,
+  "whitelistRequired": true,
+  "updatedAt": "2026-12-11T23:03:30.345Z"
 }
